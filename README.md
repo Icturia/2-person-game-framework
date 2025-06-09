@@ -1,93 +1,108 @@
-# project-ki
+# A Game Server Architecture for the Development and Evaluation of Turn-Based Two Player Strategy Games
 
+## Basic Game Server and Client README
 
+## Overview
 
-## Getting started
+This repository contains code for a simple game server and client implemented in Python. The server allows two clients to connect and play, communicating over a network using JSON for data exchange.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+## Components
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+1. **Server**: Handles client connections, game logic, and communication between clients.
+2. **Client**: Connects to the server, sends player input, and receives game updates from the server. This is an example.
+3. **Network**: Intermediary between server and client.
+4. **Gat**: Implements the rules and mechanics of the game.
 
-## Add your files
+## Requirements
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
-
-```
-cd existing_repo
-git remote add origin https://git.tu-berlin.de/lengfeld8/project-ki.git
-git branch -M main
-git push -uf origin main
-```
-
-## Integrate with your tools
-
-- [ ] [Set up project integrations](https://git.tu-berlin.de/lengfeld8/project-ki/-/settings/integrations)
-
-## Collaborate with your team
-
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
-
-## Test and Deploy
-
-Use the built-in continuous integration in GitLab.
-
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+- Python 3.x
+- Pygame
+- Numpy
+- Json
+- Time
+- Spicy
 
 ## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+1. **Server**: Run the server script (`server.py`) to start the game server. Make sure to specify the appropriate host and port. The server should be localhost, if you want to run it in your own network.
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+   ```bash
+   python server.py
+   ```
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+2. **Client**: Run the client script (`client.py`) to connect to the server and play the game. Input is right now the input in the terminal. You will need to start two clients in different terminals to start the game.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+   ```bash
+   python client.py
+   ```
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+## Configuration
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+- Server: Modify the server script to change the host address and port as needed.
+- Network: Adjust the networkt script to specify the server's address and port.
 
-## License
-For open source projects, say how it is licensed.
+## Good to know
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+- You should be able to connect to the server with clients in various languages. Try and adapt. If your experiencing issues feel free to ask for help. I will try
+- Red starts and is on top of the board
+- The server sends the game state to the client in the following JSON format:
+
+```python
+output = {
+    "board": "r1r11RG1r1r1/2r11r12/3r13/7/3b13/2b11b12/b1b11BG1b1b1 r",
+    "turn": "r,
+    "bothConnected": True,
+    "time": 120000,
+    "end": False
+}
+```
+
+- You should answer in the following format. Where `"A7-B7-1"` represents a move from position A7 to position B7 with one soldier. if the guard is moved, it counts as 1 piece.
+
+```json
+{
+    "move": "A7-B7-1"
+}
+```
+
+- The game will be counted as a loss for a client who sends a unvalid or incorrectly parsed move.
+- The game will be counted as a loss for a client who sends a move, if it is not their turn.
+
+## Contest Server
+
+If you want to start the game server with better logs, you need to call it with the logfile name. This is most conveinient with the contest script. Simply copy the path to your AI into the Template and declare which AIs should play against each other. Running the contest script results in the server and AIs starting automatically.
+
+## Alpha Beta
+
+Please note your configurations for the parameter of the evaluation function in configAlphaBeta.json and the expected moves per game in configTime.json.
+
+## Genetic Algorithm
+
+This framework contains an class for genetic learning. To controll it please state your parameters in evolution_config.json. You will also be asked for bounds for the different parameters. If not sure be generous.
+To start the process simply run the evolutionary.py
+
+## Different AI level
+
+This framework contains three diffrent levels of AI opponents. To match with them, simply connect their clients to the server.
+
+## Contest Tools
+
+You can find a swiss bracket tool under swiss.py. Just add all players and their points (start with 0) to player.txt. It will automatically generate a match file.
+You can also summarize game logs with summarize_games.py. It needs to get the path to the folder with the logs as start argument. It is currently oriented on the "Guard and Towers" logs.
+
+## Change games
+
+To change the game, that is currently under focus change the import in alphaBeta.py, evaluation.py, evolution.py, server.py, server_contest.py and if needed playManual.py. You don't need to change anythings else as long as the game is not a piece placement game.
+You may use templateGame.py to implement new games to match the interfaces.
+
+## Unit Tests
+
+Unit Tests are currently deployed for "Guard and Towers". Change accordingly.
+
+## Troubleshooting
+
+- If you encounter any issues with the server or client communication, check for errors in the console output and ensure that the network configuration is correct. Feel free to ask me under <sarah.lengfeld@campus.tu-berlin.de> or <lengfeld.sarah@gmail.com>
+
+## Credits
+
+- Developed by Sarah Lengfeld
