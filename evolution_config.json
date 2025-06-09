@@ -1,0 +1,18 @@
+{
+  "population_size":   10,
+  "generations":       20,
+  "elite_count":       2,
+  "crossover_rate":    0.7,
+  "mutation_rate":     0.1,
+  "mutation_sigma":    0.5,
+  "per_move_time_ms":  500,
+  "log_file":          "evolution.log",
+  "weight_bounds": {
+    "xMidVertical":     [-50.0, 50.0],
+    "xMidHorizontal":   [-50.0, 50.0],
+    "xEndLine":         [-50.0, 50.0],
+    "xMaterialBalance": [-50.0, 50.0],
+    "xCluster":         [-50.0, 50.0],
+    "xKing":            [-50.0, 50.0]
+  }
+}

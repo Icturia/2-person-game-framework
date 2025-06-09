@@ -1,0 +1,28 @@
+Spieler Rot: D2
+Spieler Blau: D3
+
+Red move: G7-F7-1   ---  time left: 119790
+r1r11RG1r21/2r11r12/3r13/7/3b13/2b11b12/b1b11BG1b1b1 b
+Blue move: D1-D2-1   ---  time left: 119795
+r1r11RG1r21/2r11r12/3r13/7/3b13/2b1BGb12/b1b13b1b1 r
+Red move: D7-C7-1   ---  time left: 119384
+r1r1RG2r21/2r11r12/3r13/7/3b13/2b1BGb12/b1b13b1b1 b
+Blue move: D3-D4-1   ---  time left: 119410
+r1r1RG2r21/2r11r12/3r13/3b13/7/2b1BGb12/b1b13b1b1 r
+Red move: C6-B6-1   ---  time left: 118781
+r1r1RG2r21/1r12r12/3r13/3b13/7/2b1BGb12/b1b13b1b1 b
+Blue move: D4-D5-1   ---  time left: 118803
+r1r1RG2r21/1r12r12/3b13/7/7/2b1BGb12/b1b13b1b1 r
+Red move: B6-B7-1   ---  time left: 118064
+r1r2RG2r21/4r12/3b13/7/7/2b1BGb12/b1b13b1b1 b
+Blue move: D5-D6-1   ---  time left: 118016
+r1r2RG2r21/3b1r12/7/7/7/2b1BGb12/b1b13b1b1 r
+Red move: E6-E7-1   ---  time left: 117167
+r1r2RG1r1r21/3b13/7/7/7/2b1BGb12/b1b13b1b1 b
+Blue move: D6-D7-1   ---  time left: 117133
+r1r2RGb1r1r21/7/7/7/7/2b1BGb12/b1b13b1b1 r
+Red move: E7-F7-1   ---  time left: 116098
+r1r2RGb11r31/7/7/7/7/2b1BGb12/b1b13b1b1 b
+Blue move: D7-C7-1   ---  time left: 116071
+r1r2b1b01r31/7/7/7/7/2b1BGb12/b1b13b1b1 r
+Game finished win, win: b

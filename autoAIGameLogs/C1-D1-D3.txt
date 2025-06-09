@@ -1,0 +1,48 @@
+Spieler Rot: D1
+Spieler Blau: D3
+
+Red move: E6-E7-1   ---  time left: 119904
+r1r11RGr1r1r1/2r14/3r13/7/3b13/2b11b12/b1b11BG1b1b1 b
+Blue move: B1-A1-1   ---  time left: 119615
+r1r11RGr1r1r1/2r14/3r13/7/3b13/2b11b12/b22BG1b1b1 r
+Red move: D5-C5-1   ---  time left: 119808
+r1r11RGr1r1r1/2r14/2r14/7/3b13/2b11b12/b22BG1b1b1 b
+Blue move: D3-D4-1   ---  time left: 119217
+r1r11RGr1r1r1/2r14/2r14/3b13/7/2b11b12/b22BG1b1b1 r
+Red move: B7-C7-1   ---  time left: 119709
+r11r1RGr1r1r1/2r14/2r14/3b13/7/2b11b12/b22BG1b1b1 b
+Blue move: D4-D5-1   ---  time left: 118628
+r11r1RGr1r1r1/2r14/2r1b13/7/7/2b11b12/b22BG1b1b1 r
+Red move: C6-B6-1   ---  time left: 119601
+r11r1RGr1r1r1/1r15/2r1b13/7/7/2b11b12/b22BG1b1b1 b
+Blue move: D5-C5-1   ---  time left: 117924
+r11r1RGr1r1r1/1r15/2b14/7/7/2b11b12/b22BG1b1b1 r
+Red move: A7-A6-1   ---  time left: 119499
+2r1RGr1r1r1/r1r15/2b14/7/7/2b11b12/b22BG1b1b1 b
+Blue move: C5-C6-1   ---  time left: 117045
+2r1RGr1r1r1/r1r1b14/7/7/7/2b11b12/b22BG1b1b1 r
+Red move: C7-C6-1   ---  time left: 119401
+3RGr1r1r1/r1r1r14/7/7/7/2b11b12/b22BG1b1b1 b
+Blue move: C2-C3-1   ---  time left: 115931
+3RGr1r1r1/r1r1r14/7/7/2b14/4b12/b22BG1b1b1 r
+Red move: E7-F7-1   ---  time left: 119297
+3RG1r2r1/r1r1r14/7/7/2b14/4b12/b22BG1b1b1 b
+Blue move: C3-C4-1   ---  time left: 114744
+3RG1r2r1/r1r1r14/7/2b14/7/4b12/b22BG1b1b1 r
+Red move: A6-A5-1   ---  time left: 119187
+3RG1r2r1/1r1r14/r16/2b14/7/4b12/b22BG1b1b1 b
+Blue move: C4-C5-1   ---  time left: 113422
+3RG1r2r1/1r1r14/r11b14/7/7/4b12/b22BG1b1b1 r
+Red move: B6-A6-1   ---  time left: 119087
+3RG1r2r1/r11r14/r11b14/7/7/4b12/b22BG1b1b1 b
+Blue move: C5-C6-1   ---  time left: 111927
+3RG1r2r1/r11b14/r16/7/7/4b12/b22BG1b1b1 r
+Red move: F7-F6-1   ---  time left: 118978
+3RG1r1r1/r11b12r11/r16/7/7/4b12/b22BG1b1b1 b
+Blue move: C6-C7-1   ---  time left: 110320
+2b1RG1r1r1/r14r11/r16/7/7/4b12/b22BG1b1b1 r
+Red move: F7-G7-1   ---  time left: 118870
+2b1RG2r2/r14r11/r16/7/7/4b12/b22BG1b1b1 b
+Blue move: C7-D7-1   ---  time left: 108564
+2b0b12r2/r14r11/r16/7/7/4b12/b22BG1b1b1 r
+Game finished win, win: b

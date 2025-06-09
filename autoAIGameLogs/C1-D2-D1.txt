@@ -1,0 +1,134 @@
+Spieler Rot: D2
+Spieler Blau: D1
+
+Red move: D7-D6-1   ---  time left: 119789
+r1r13r1r1/2r1RGr12/3r13/7/3b13/2b11b12/b1b11BG1b1b1 b
+Blue move: C2-D2-1   ---  time left: 119898
+r1r13r1r1/2r1RGr12/3r13/7/3b13/3b1b12/b1b11BG1b1b1 r
+Red move: C6-C7-1   ---  time left: 119415
+r1r1r12r1r1/3RGr12/3r13/7/3b13/3b1b12/b1b11BG1b1b1 b
+Blue move: F1-F2-1   ---  time left: 119796
+r1r1r12r1r1/3RGr12/3r13/7/3b13/3b1b1b11/b1b11BG2b1 r
+Red move: D6-D7-1   ---  time left: 118836
+r1r1r1RG1r1r1/4r12/3r13/7/3b13/3b1b1b11/b1b11BG2b1 b
+Blue move: D1-E1-1   ---  time left: 119697
+r1r1r1RG1r1r1/4r12/3r13/7/3b13/3b1b1b11/b1b12BG1b1 r
+Red move: E6-E7-1   ---  time left: 118063
+r1r1r1RGr1r1r1/7/3r13/7/3b13/3b1b1b11/b1b12BG1b1 b
+Blue move: F2-E2-1   ---  time left: 119600
+r1r1r1RGr1r1r1/7/3r13/7/3b13/3b1b22/b1b12BG1b1 r
+Red move: E7-F7-1   ---  time left: 117163
+r1r1r1RG1r2r1/7/3r13/7/3b13/3b1b22/b1b12BG1b1 b
+Blue move: G1-G2-1   ---  time left: 119492
+r1r1r1RG1r2r1/7/3r13/7/3b13/3b1b21b1/b1b12BG2 r
+Red move: D5-D6-1   ---  time left: 116068
+r1r1r1RG1r2r1/3r13/7/7/3b13/3b1b21b1/b1b12BG2 b
+Blue move: D2-E2-1   ---  time left: 119392
+r1r1r1RG1r2r1/3r13/7/7/3b13/4b31b1/b1b12BG2 r
+Red move: D6-C6-1   ---  time left: 114820
+r1r1r1RG1r2r1/2r14/7/7/3b13/4b31b1/b1b12BG2 b
+Blue move: E2-E4-2   ---  time left: 119281
+r1r1r1RG1r2r1/2r14/7/4b22/3b13/4b11b1/b1b12BG2 r
+Red move: A7-B7-1   ---  time left: 113411
+1r2r1RG1r2r1/2r14/7/4b22/3b13/4b11b1/b1b12BG2 b
+Blue move: E4-E3-1   ---  time left: 119176
+1r2r1RG1r2r1/2r14/7/4b12/3b1b12/4b11b1/b1b12BG2 r
+Red move: B7-A7-1   ---  time left: 111955
+r1r1r1RG1r2r1/2r14/7/4b12/3b1b12/4b11b1/b1b12BG2 b
+Blue move: E2-E3-1   ---  time left: 119079
+r1r1r1RG1r2r1/2r14/7/4b12/3b1b22/6b1/b1b12BG2 r
+Red move: A7-B7-1   ---  time left: 110358
+1r2r1RG1r2r1/2r14/7/4b12/3b1b22/6b1/b1b12BG2 b
+Blue move: B1-B2-1   ---  time left: 118980
+1r2r1RG1r2r1/2r14/7/4b12/3b1b22/1b14b1/b13BG2 r
+Red move: B7-A7-1   ---  time left: 108619
+r1r1r1RG1r2r1/2r14/7/4b12/3b1b22/1b14b1/b13BG2 b
+Blue move: A1-B1-1   ---  time left: 118871
+r1r1r1RG1r2r1/2r14/7/4b12/3b1b22/1b14b1/1b12BG2 r
+Red move: A7-B7-1   ---  time left: 106689
+1r2r1RG1r2r1/2r14/7/4b12/3b1b22/1b14b1/1b12BG2 b
+Blue move: D3-E3-1   ---  time left: 118761
+1r2r1RG1r2r1/2r14/7/4b12/4b32/1b14b1/1b12BG2 r
+Red move: B7-A7-1   ---  time left: 104704
+r1r1r1RG1r2r1/2r14/7/4b12/4b32/1b14b1/1b12BG2 b
+Blue move: E3-E2-1   ---  time left: 118642
+r1r1r1RG1r2r1/2r14/7/4b12/4b22/1b12b11b1/1b12BG2 r
+Red move: A7-B7-1   ---  time left: 102625
+1r2r1RG1r2r1/2r14/7/4b12/4b22/1b12b11b1/1b12BG2 b
+Blue move: B1-C1-1   ---  time left: 118544
+1r2r1RG1r2r1/2r14/7/4b12/4b22/1b12b11b1/2b11BG2 r
+Red move: B7-A7-1   ---  time left: 100464
+r1r1r1RG1r2r1/2r14/7/4b12/4b22/1b12b11b1/2b11BG2 b
+Blue move: E2-D2-1   ---  time left: 118446
+r1r1r1RG1r2r1/2r14/7/4b12/4b22/1b11b12b1/2b11BG2 r
+Red move: A7-B7-1   ---  time left: 98172
+1r2r1RG1r2r1/2r14/7/4b12/4b22/1b11b12b1/2b11BG2 b
+Blue move: E4-E3-1   ---  time left: 118332
+1r2r1RG1r2r1/2r14/7/7/4b32/1b11b12b1/2b11BG2 r
+Red move: B7-B5-2   ---  time left: 95800
+2r1RG1r2r1/2r14/1r25/7/4b32/1b11b12b1/2b11BG2 b
+Blue move: E3-D3-1   ---  time left: 118222
+2r1RG1r2r1/2r14/1r25/7/3b1b22/1b11b12b1/2b11BG2 r
+Red move: B5-C5-1   ---  time left: 93305
+2r1RG1r2r1/2r14/1r1r14/7/3b1b22/1b11b12b1/2b11BG2 b
+Blue move: E3-E5-2   ---  time left: 118119
+2r1RG1r2r1/2r14/1r1r11b22/7/3b13/1b11b12b1/2b11BG2 r
+Red move: C5-C6-1   ---  time left: 90821
+2r1RG1r2r1/2r24/1r12b22/7/3b13/1b11b12b1/2b11BG2 b
+Blue move: C1-C2-1   ---  time left: 118010
+2r1RG1r2r1/2r24/1r12b22/7/3b13/1b1b1b12b1/4BG2 r
+Red move: C6-C4-2   ---  time left: 88207
+2r1RG1r2r1/7/1r12b22/2r24/3b13/1b1b1b12b1/4BG2 b
+Blue move: D2-E2-1   ---  time left: 117900
+2r1RG1r2r1/7/1r12b22/2r24/3b13/1b1b11b11b1/4BG2 r
+Red move: C4-B4-1   ---  time left: 85553
+2r1RG1r2r1/7/1r12b22/1r1r14/3b13/1b1b11b11b1/4BG2 b
+Blue move: G2-G3-1   ---  time left: 117791
+2r1RG1r2r1/7/1r12b22/1r1r14/3b12b1/1b1b11b12/4BG2 r
+Red move: F7-F6-1   ---  time left: 82820
+2r1RG1r1r1/5r11/1r12b22/1r1r14/3b12b1/1b1b11b12/4BG2 b
+Blue move: E5-G5-2   ---  time left: 117679
+2r1RG1r1r1/5r11/1r14b2/1r1r14/3b12b1/1b1b11b12/4BG2 r
+Red move: C4-B4-1   ---  time left: 80063
+2r1RG1r1r1/5r11/1r14b2/1r25/3b12b1/1b1b11b12/4BG2 b
+Blue move: D3-D2-1   ---  time left: 117574
+2r1RG1r1r1/5r11/1r14b2/1r25/6b1/1b1b1b1b12/4BG2 r
+Red move: B4-B2-2   ---  time left: 77237
+2r1RG1r1r1/5r11/1r14b2/7/6b1/1r2b1b1b12/4BG2 b
+Blue move: G5-G4-1   ---  time left: 117477
+2r1RG1r1r1/5r11/1r14b1/6b1/6b1/1r2b1b1b12/4BG2 r
+Red move: F6-F7-1   ---  time left: 74325
+2r1RG1r2r1/7/1r14b1/6b1/6b1/1r2b1b1b12/4BG2 b
+Blue move: E2-F2-1   ---  time left: 117365
+2r1RG1r2r1/7/1r14b1/6b1/6b1/1r2b1b11b11/4BG2 r
+Red move: F7-F6-1   ---  time left: 71454
+2r1RG1r1r1/5r11/1r14b1/6b1/6b1/1r2b1b11b11/4BG2 b
+Blue move: C2-D2-1   ---  time left: 117261
+2r1RG1r1r1/5r11/1r14b1/6b1/6b1/1r21b21b11/4BG2 r
+Red move: B2-D2-2   ---  time left: 68509
+2r1RG1r1r1/5r11/1r14b1/6b1/6b1/3r21b11/4BG2 b
+Blue move: G3-G4-1   ---  time left: 117168
+2r1RG1r1r1/5r11/1r14b1/6b2/7/3r21b11/4BG2 r
+Red move: D2-F2-2   ---  time left: 65603
+2r1RG1r1r1/5r11/1r14b1/6b2/7/5r21/4BG2 b
+Blue move: G5-F5-1   ---  time left: 117071
+2r1RG1r1r1/5r11/1r13b11/6b2/7/5r21/4BG2 r
+Red move: F6-F5-1   ---  time left: 62637
+2r1RG1r1r1/7/1r13r11/6b2/7/5r21/4BG2 b
+Blue move: E1-D1-1   ---  time left: 116968
+2r1RG1r1r1/7/1r13r11/6b2/7/5r21/3BG3 r
+Red move: F2-E2-1   ---  time left: 59722
+2r1RG1r1r1/7/1r13r11/6b2/7/4r1r11/3BG3 b
+Blue move: G4-G2-2   ---  time left: 116865
+2r1RG1r1r1/7/1r13r11/7/7/4r1r1b2/3BG3 r
+Red move: E2-F2-1   ---  time left: 56813
+2r1RG1r1r1/7/1r13r11/7/7/5r2b2/3BG3 b
+Blue move: G2-G4-2   ---  time left: 116756
+2r1RG1r1r1/7/1r13r11/6b2/7/5r21/3BG3 r
+Red move: F2-E2-1   ---  time left: 53808
+2r1RG1r1r1/7/1r13r11/6b2/7/4r1r11/3BG3 b
+Blue move: D1-E1-1   ---  time left: 116653
+2r1RG1r1r1/7/1r13r11/6b2/7/4r1r11/4BG2 r
+Red move: E2-E1-1   ---  time left: 50868
+2r1RG1r1r1/7/1r13r11/6b2/7/4r0r11/4r12 b
+Game finished win, win: r
